@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* HEADER */
+header {
+    background-color: #41b8d3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    width: 150px;
+    margin-top: 10px;
+}
+
+/* CONTENT */
+.container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: aqua;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color:aqua;
+}
+
+/* TEAM */
+.team-img {
+    width: 350px;
+    border-radius: 8px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 9px;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 15px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
